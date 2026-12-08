@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "envmedic-cli"
+version = "0.1.0"
+description = "Read-only, privacy-conscious project environment diagnostics"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+authors = [{name = "Vaibhav Dureja"}]
+dependencies = []
+
+[project.scripts]
+envmedic = "envmedic:main"
+
+[project.urls]
+Repository = "https://github.com/VaibhavDureja/EnvMedic"
+Issues = "https://github.com/VaibhavDureja/EnvMedic/issues"
+
+[tool.setuptools]
+py-modules = ["envmedic"]
